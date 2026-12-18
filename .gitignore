@@ -1,0 +1,8 @@
+node_modules
+dist
+shots
+/*.jpg
+/*.png
+CLAUDE.md
+AGENTS.md
+.claude
